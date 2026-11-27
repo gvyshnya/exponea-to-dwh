@@ -4,7 +4,7 @@ DEVELOPMENT_DB = {
     'server': 'abcdev-mx.database.windows.net',
     'user': 'mx-admin',
     'database': 'abc_country_mart_mx',
-    'password': 'Coo1@dba'
+    'password': getenv('MSSQL_PASS')
 }
 
 PRODUCTION_DBS = {
