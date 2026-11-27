@@ -1,0 +1,15 @@
+*.pyc
+exponea_config.py
+*pycache*
+todo.txt
+/myenv
+/dwh_export
+../mypython/
+.DS_Store
+/data
+.idea/
+.vscode/
+venv/
+Pipfile
+Pipfile.lock
+*/dwh_export/
